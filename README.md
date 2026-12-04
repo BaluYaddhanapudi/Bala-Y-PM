@@ -1,4 +1,4 @@
-# Bala-Y-PM
+# Hello, GitHub! 👋
 
 I'm Bala Subrahmanyam Yaddhanapudi, a Product Manager.
 
